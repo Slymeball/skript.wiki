@@ -8,6 +8,8 @@ In my towns script, there are two commands and (cba to count) subcommands.
   - `/town disband <confirm>` - Disbands the player's town.
   - `/town info [name]` - Gives info a town. If `[name]` is not filled, it will give info about the player's town.
   - `/town players [name]` - Gives the citizen list of a town. If `[name]` is not filled, it will give the citizen list of the player's town.
+  - `/town home` - Teleports the player to the town's home.
+  - `/town warp [name]` - Teleports the player to a town's public warp. If `[name]` is not filled, it will teleport the player to their town's public warp.
   - `/town invite <player>` - If the player who executes the command is in a position where they can invite players, `<player>` will be invited to join the town.
     - The invite will fail to send if the player is already in a town.
   - `/town remove <player>` - If the player who executes the command is in a position where they can remove players, `<player>` will be removed from the town.
@@ -18,5 +20,6 @@ In my towns script, there are two commands and (cba to count) subcommands.
     - The request will fail to send if the player is not in the executor's town.
   - `/town transfer <player> <confirm>` - If the player who executes the command is in a position where they can transfer town ownership to other players, `<player>` will be transferred ownership of the town.
     - The request will fail to send if the player is not in the executor's town.
+  - `/town sethome` - If the player who executes the command is in a position where they can change the home of the town, the town home will be set to the player's position.
 - `/tc [text]` - Sends a message to your town members.
   - The same effect can be achieved if a normal chat message starts with a ">" symbol.
