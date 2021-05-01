@@ -22,6 +22,6 @@ In my towns script, there are two commands and (cba to count) subcommands.
     - The request will fail to send if the player is not in the executor's town.
   - `/town transfer <player> <confirm>` - If the player who executes the command is in a position where they can transfer town ownership to other players, `<player>` will be transferred ownership of the town.
     - The request will fail to send if the player is not in the executor's town.
-  - `/town sethome` - If the player who executes the command is in a position where they can change the home of the town, the town home will be set to the player's position.
+  - `/town settings` - Changes the settings of the town.
 - `/tc [text]` - Sends a message to your town members.
   - The same effect can be achieved if a normal chat message starts with a ">" symbol.
