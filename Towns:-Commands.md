@@ -10,6 +10,7 @@ In my towns script, there are two commands and (cba to count) subcommands.
   - `/town players [name]` - Gives the citizen list of a town. If `[name]` is not filled, it will give the citizen list of the player's town.
   - `/town home` - Teleports the player to the town's home.
   - `/town warp [name]` - Teleports the player to a town's public warp. If `[name]` is not filled, it will teleport the player to their town's public warp.
+  - `/town claim` - If the player who executes the command is in a position where they can claim chunks, the chunk they are standing in will be claimed.
   - `/town invite <player>` - If the player who executes the command is in a position where they can invite players, `<player>` will be invited to join the town.
     - The invite will fail to send if the player is already in a town.
   - `/town remove <player>` - If the player who executes the command is in a position where they can remove players, `<player>` will be removed from the town.
