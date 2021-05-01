@@ -1,4 +1,2 @@
 # Towns
-Commands
-Permissions
-How-Tos
+- [Commands](https://github.com/Slymeball/skript/wiki/Towns:-Commands)
