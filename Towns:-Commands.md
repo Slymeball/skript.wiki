@@ -5,9 +5,11 @@ In my towns script, there are two commands and (cba to count) subcommands.
     - `/towns`
     - `/towny`
   - `/town create <name>` - Create a town in the player's chunk.
+  - `/town accept [name]` - Accepts an invite. If `[name]` is not filled, it will accept the most recent invite.
+  - `/town deny [name]` - Declines an invite. If `[name]` is not filled, it will decline the most recent invite.
   - `/town disband <confirm>` - Disbands the player's town.
     - Alias: `delete`
-  - `/town leave <confirm>` - Removes the player from the town's member list (if they are not owner)
+  - `/town leave <confirm>` - Removes the player from the town's member list (if they are not the owner).
   - `/town info [name]` - Gives info a town. If `[name]` is not filled, it will give info about the player's town.
   - `/town players [name]` - Gives the citizen list of a town. If `[name]` is not filled, it will give the citizen list of the player's town.
   - `/town home` - Teleports the player to the town's home.
